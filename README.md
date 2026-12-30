@@ -1,0 +1,38 @@
+# Mai Disk
+
+**All-in-One Windows Disk Partition Manager** built with **Rust + Tauri v2 + React + TypeScript + Tailwind CSS**.
+
+## Download (Tải về)
+
+Tải bản cài đặt mới nhất tại [GitHub Releases](https://github.com/nghiencarcom/MaiDisk/releases/latest):
+
+- **Khuyến nghị (Recommended):** `Mai Disk_1.0.0_x64-setup.exe` (NSIS installer — cài vào `C:\Program Files\Mai Disk`, tự xin quyền **Administrator** khi cài và khi mở app).
+- **MSI:** `Mai Disk_1.0.0_x64_en-US.msi`
+- **Portable:** `mai-disk.exe` *(lưu ý: nếu muốn thao tác trên ổ `D:`, hãy đặt file `.exe` trên ổ `C:` hoặc dùng bộ cài `setup.exe`)*
+
+## Tính năng chính / Key Features
+
+- **Quản lý phân vùng trực quan (Drag & Drop):** Kéo thả đổi kích thước, vẽ vùng trống mới, gộp phân vùng, xem trước Trước → Sau trước khi áp dụng.
+- **Tạo / Xóa / Format / Resize / Split 1-Click:** Hỗ trợ NTFS, exFAT, FAT32 (tự kiểm soát giới hạn 32 GB của Windows).
+- **Mở rộng C: từ D: (1-Click):** Chọn chính xác dung lượng mong muốn bằng thanh trượt, ô nhập GB, hoặc nút chọn nhanh (`+50/+100/+150/+200 GB`, `Max`); sao chép dữ liệu đa luồng bằng `robocopy /MT:16 /XJ` kèm tự động rollback nếu có lỗi.
+- **Gộp an toàn & hấp thụ vùng trống bên trái (`AbsorbLeftUnallocated`).**
+- **Chuyển đổi không mất dữ liệu FAT32 → NTFS**, **Secure Wipe**, **Đổi ký tự ổ đĩa**, **Đổi nhãn**, **Ẩn/Hiện**, **Khởi tạo & chuyển đổi MBR ↔ GPT** (ổ trống).
+- **Tích hợp tiện ích:** Space Analyzer (đa luồng Rust), Disk Benchmark (Seq & 4K IOPS), Kiểm tra sức khỏe SMART & `Repair-Volume`, VHDX Sandbox, Audit Log.
+- **Giao diện sáng/tối & đa ngôn ngữ (Tiếng Việt / English).**
+- **An toàn mặc định:** Khóa bảo vệ phân vùng hệ thống/EFI/MSR/Recovery, chặn tự xóa ổ chứa app đang chạy, và thực thi qua hàng đợi với UAC `requireAdministrator`.
+
+## Development & Build
+
+```bash
+npm install
+npm run tauri dev      # Development mode
+npm run build          # Frontend type-check & Vite build
+npm run tauri build    # Build release .exe, .msi & NSIS setup.exe
+```
+
+Run Rust tests:
+
+```bash
+cd src-tauri
+cargo test
+```
