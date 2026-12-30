@@ -6,9 +6,12 @@
 
 Tải bản cài đặt mới nhất tại [GitHub Releases](https://github.com/nghiencarcom/MaiDisk/releases/latest):
 
-- **Khuyến nghị (Recommended):** `Mai Disk_1.0.0_x64-setup.exe` (NSIS installer — cài vào `C:\Program Files\Mai Disk`, tự xin quyền **Administrator** khi cài và khi mở app).
-- **MSI:** `Mai Disk_1.0.0_x64_en-US.msi`
-- **Portable:** `mai-disk.exe` *(lưu ý: nếu muốn thao tác trên ổ `D:`, hãy đặt file `.exe` trên ổ `C:` hoặc dùng bộ cài `setup.exe`)*
+| Kiến trúc | Setup EXE *(Khuyến nghị — cài vào `C:\Program Files\Mai Disk`, tự chạy Admin)* | Portable EXE *(chạy trực tiếp)* |
+| --- | --- | --- |
+| **64-bit (x64)** | `Mai.Disk_1.0.0_x64-setup.exe` | `Mai.Disk_1.0.0_x64-portable.exe` |
+| **32-bit (x86)** | `Mai.Disk_1.0.0_x86-setup.exe` | `Mai.Disk_1.0.0_x86-portable.exe` |
+
+> Lưu ý: Với bản **Portable**, nếu muốn thao tác trên ổ `D:`, hãy đặt file `.exe` trên ổ `C:` hoặc dùng bộ cài **Setup EXE**.
 
 ## Tính năng chính / Key Features
 
