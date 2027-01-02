@@ -39,3 +39,9 @@ Run Rust tests:
 cd src-tauri
 cargo test
 ```
+
+## Trang tải chính thức & Hướng dẫn tiếng Việt
+
+- **Tải Mai Disk (Windows 64-bit & 32-bit, Setup & Portable):** https://maivideo.top/tools/mai-disk
+- **Hướng dẫn mở rộng ổ C từ ổ D không mất dữ liệu:** https://maivideo.top/huong-dan/mo-rong-o-c-tu-o-d-windows-khong-mat-du-lieu
+- **Công cụ liên quan:** [Mai Clean (Dọn dẹp đa nền tảng)](https://maivideo.top/tools/mai-clean) · [Mai Login (Anti-Detect Browser NO-CDP)](https://maivideo.top/tools/mai-login) · [Tổng hợp Tools Mai Video](https://maivideo.top/tools)
